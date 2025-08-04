@@ -1,0 +1,130 @@
+// 公共变量
+.user-wraper {
+  ::v-deep .el-form {
+    .el-input__inner {
+      height: 38px;
+      line-height: 38px;
+      border-radius: 2px;
+    }
+
+    .el-form-item__content {
+      line-height: 38px;
+    }
+
+    .el-form-item__label {
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+
+    .el-button {
+      padding-top: 11px;
+      padding-bottom: 11px;
+      border-radius: 2px;
+    }
+  }
+
+  .reginter {
+    .agreement {
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+      .el-checkbox__label,
+      .el-link {
+        font-size: 12px;
+      }
+    }
+  }
+
+  // 获取验证码
+  .verifyCode {
+    ::v-deep .el-button {
+      width: 120px;
+      border-top-left-radius: 0;
+      border-bottom-left-radius: 0;
+    }
+
+    ::v-deep .el-input__inner {
+      border-top-right-radius: 0;
+      border-bottom-right-radius: 0;
+      border-right-width: 0;
+    }
+  }
+
+  .modify {
+    margin-bottom: 30px;
+
+    .no-text {
+      color: $text-color-auxiliary;
+    }
+  }
+
+  .login-submit {
+    width: 100%;
+  }
+}
+
+.user-popup {
+  ::v-deep .el-dialog {
+    width: 540px;
+    border-radius: 4px;
+
+    .el-dialog__body {
+      padding: 30px 100px 50px;
+    }
+  }
+
+  // tab 切换
+  ::v-deep .tab {
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    margin-bottom: 45px;
+
+    ::v-deep .el-link {
+      padding: 0 20px;
+      font-size: 15px;
+    }
+
+    ::v-deep .el-link + .el-link {
+      border-left: 1px solid $border-color-divider;
+    }
+  }
+
+  ::v-deep .reginter-footer {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  ::v-deep .login-submit {
+    width: 100%;
+  }
+
+  ::v-deep .modify {
+    margin-bottom: 30px;
+
+    .no-text {
+      color: $text-color-auxiliary;
+    }
+  }
+}
+
+.user-page {
+  ::v-deep .el-form-item__label {
+    display: none;
+  }
+
+  // tab 切换
+  .tab {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+  }
+
+  .reginter-footer {
+    display: flex;
+    justify-content: space-between;
+    ::v-deep .el-button {
+      width: 100%;
+      margin-bottom: 15px;
+    }
+  }
+}

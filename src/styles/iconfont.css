@@ -1,0 +1,342 @@
+@font-face {
+  font-family: 'eduline'; /* Project id 1657575 */
+  src: url('./iconfont/iconfont.woff2?t=1695368884895') format('woff2'),
+    url('./iconfont/iconfont.woff?t=1695368884895') format('woff'),
+    url('./iconfont/iconfont.ttf?t=1695368884895') format('truetype');
+}
+
+[class^='edu-icon-'],
+[class*='edu-icon-'] {
+  font-family: 'eduline' !important;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.edu-icon--left {
+  margin-right: 5px;
+}
+
+.edu-icon--right {
+  margin-left: 5px;
+}
+
+.edu-icon-shikan1:before {
+  content: '\e69a';
+}
+
+.edu-icon-bofangye-zhankaimulu:before {
+  content: '\e697';
+}
+
+.edu-icon-bofangye-shouqimulu:before {
+  content: '\e698';
+}
+
+.edu-icon-kefuzhongxin:before {
+  content: '\e68f';
+}
+
+.edu-icon-huanyipi:before {
+  content: '\e690';
+}
+
+.edu-icon-xuexizhongxin:before {
+  content: '\e691';
+}
+
+.edu-icon-gouwuche1:before {
+  content: '\e692';
+}
+
+.edu-icon-xiaoxizhongxin:before {
+  content: '\e695';
+}
+
+.edu-icon-xuexijilu:before {
+  content: '\e696';
+}
+
+.edu-icon-mianshouzhongxin:before {
+  content: '\e688';
+}
+
+.edu-icon-order_copy_icon:before {
+  content: '\e681';
+}
+
+.edu-icon-explain_icon:before {
+  content: '\e675';
+}
+
+.edu-icon-zhuanxiang_answer:before {
+  content: '\e661';
+}
+
+.edu-icon-fubao:before {
+  content: '\e65d';
+}
+
+.edu-icon-zhi:before {
+  content: '\e659';
+}
+
+.edu-icon-weixin:before {
+  content: '\e65a';
+}
+
+.edu-icon-yue:before {
+  content: '\e65b';
+}
+
+.edu-icon-shikan:before {
+  content: '\e65c';
+}
+
+.edu-icon-kefu:before {
+  content: '\e63c';
+}
+
+.edu-icon-xingzhuang:before {
+  content: '\e612';
+}
+
+.edu-icon-Arrowtopup:before {
+  content: '\e9d4';
+}
+
+.edu-icon-kaishi:before {
+  content: '\e672';
+}
+
+.edu-icon-flower:before {
+  content: '\e620';
+}
+
+.edu-icon-luzhi:before {
+  content: '\e621';
+}
+
+.edu-icon-jieshu1:before {
+  content: '\e623';
+}
+
+.edu-icon-dianhua:before {
+  content: '\e64a';
+}
+
+.edu-icon-shexiang:before {
+  content: '\e626';
+}
+
+.edu-icon-tuichu1:before {
+  content: '\e628';
+}
+
+.edu-icon-store:before {
+  content: '\e618';
+}
+
+.edu-icon-zhibozhong:before {
+  content: '\e673';
+}
+
+.edu-icon-xinsui:before {
+  content: '\e616';
+}
+
+.edu-icon-xueshengicon:before {
+  content: '\e62f';
+}
+
+.edu-icon-xiaoxi:before {
+  content: '\e61c';
+}
+
+.edu-icon-fenxiang1:before {
+  content: '\e700';
+}
+
+.edu-icon-remen:before {
+  content: '\e647';
+}
+
+.edu-icon-fl-renminbi:before {
+  content: '\e634';
+}
+
+.edu-icon-dingdan:before {
+  content: '\e75b';
+}
+
+.edu-icon-gonggao:before {
+  content: '\e64f';
+}
+
+.edu-icon-tool-box:before {
+  content: '\e609';
+}
+
+.edu-icon-chehui:before {
+  content: '\e60c';
+}
+
+.edu-icon-icon23901:before {
+  content: '\e60d';
+}
+
+.edu-icon-tuxing:before {
+  content: '\e610';
+}
+
+.edu-icon-xiangpi:before {
+  content: '\e955';
+}
+
+.edu-icon-shezhi1:before {
+  content: '\e611';
+}
+
+.edu-icon-bi:before {
+  content: '\e777';
+}
+
+.edu-icon-tuichu:before {
+  content: '\e627';
+}
+
+.edu-icon-shipin:before {
+  content: '\e704';
+}
+
+.edu-icon-tiwen:before {
+  content: '\e693';
+}
+
+.edu-icon-biaoqing:before {
+  content: '\e64c';
+}
+
+.edu-icon-bijiben-xuanzhong:before {
+  content: '\e714';
+}
+
+.edu-icon-zengdayinliang:before {
+  content: '\e60e';
+}
+
+.edu-icon-zantingtingzhi:before {
+  content: '\e607';
+}
+
+.edu-icon-shejiao:before {
+  content: '\e68a';
+}
+
+.edu-icon-shu:before {
+  content: '\e643';
+}
+
+.edu-icon-financetb:before {
+  content: '\e6ff';
+}
+
+.edu-icon-shitiguanli:before {
+  content: '\e7b0';
+}
+
+.edu-icon-shezhi:before {
+  content: '\e676';
+}
+
+.edu-icon-shoucang1:before {
+  content: '\e605';
+}
+
+.edu-icon-yaoqing:before {
+  content: '\e6aa';
+}
+
+.edu-icon-shengxu:before {
+  content: '\e66b';
+}
+
+.edu-icon-shouji:before {
+  content: '\e63e';
+}
+
+.edu-icon-suo:before {
+  content: '\e642';
+}
+
+.edu-icon-daojishi:before {
+  content: '\e60f';
+}
+
+.edu-icon-bianji:before {
+  content: '\e7fd';
+}
+
+.edu-icon-collect:before {
+  content: '\e606';
+}
+
+.edu-icon-xaingqing:before {
+  content: '\e67c';
+}
+
+.edu-icon-dingbu:before {
+  content: '\e713';
+}
+
+.edu-icon-quanxuan:before {
+  content: '\e61e';
+}
+
+.edu-icon-dianzan_active:before {
+  content: '\e600';
+}
+
+.edu-icon-shoucang:before {
+  content: '\e603';
+}
+
+.edu-icon-quanping:before {
+  content: '\edd0';
+}
+
+.edu-icon-bofang:before {
+  content: '\e702';
+}
+
+.edu-icon-saoma:before {
+  content: '\e660';
+}
+
+.edu-icon-kefu1:before {
+  content: '\e653';
+}
+
+.edu-icon-xiazai:before {
+  content: '\e694';
+}
+
+.edu-icon-gouwuche:before {
+  content: '\e601';
+}
+
+.edu-icon-pinglun:before {
+  content: '\e624';
+}
+
+.edu-icon-fenxiang:before {
+  content: '\e604';
+}
+
+.edu-icon-historyrecord:before {
+  content: '\e622';
+}
+
+.edu-icon-xiayiji:before {
+  content: '\e641';
+}

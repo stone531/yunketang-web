@@ -1,0 +1,25 @@
+/*
+  * 通用样式颜色
+ */
+/* 行为相关颜色 */
+$color-success: #67c23a; //成功
+$color-warning: #e6a23c; //警告
+$color-danger: #f54030; //危险
+$color-white: #fff; //反色
+
+/* 文字颜色 */
+$text-color-import: #303133; //基本色，大标题、重要性文字
+$text-color-secondary: #606266; //次要文字（多用于列表、详情头像名称）
+$text-color-auxiliary: #909399; //辅助性文字
+$text-color-white: #fff; //白色
+$text-color-price: #f54030; //价格
+$text-color-error: #f54030; //危险
+$text-color-free: #67c23a; //免费
+$text-color-other: #ff8a52; //活动、点赞、收藏等
+
+/* 背景颜色 */
+$bg-color-grey: #f7f7f7;
+
+/* 边框颜色 */
+$border-color-divider: #ebeef5; //分割线
+$border-color-wireframe: #e4e7ed; //线框（多选框、评论框）

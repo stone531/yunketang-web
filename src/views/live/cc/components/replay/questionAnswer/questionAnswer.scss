@@ -1,0 +1,91 @@
+@import '@views/live/cc/assets/styles/mixin.scss';
+
+.question-answer {
+  @include width-height-full();
+  .question-header {
+    @include width-height(100%, 35px);
+    background-color: #e8e8e8;
+    .question-icon-wrap {
+      float: left;
+      .question-icon {
+        @include width-height-same(22px);
+        background-image: url(~@views/live/cc/assets/images/icon-playbar.png);
+        background-repeat: no-repeat;
+        background-position: -53px -272px;
+        display: inline-block;
+        margin: 5px 0 0 15px;
+      }
+    }
+    .question-title {
+      float: left;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 35px;
+      color: #333;
+      margin-left: 10px;
+    }
+  }
+  .question-body {
+    @include layout(35px, 0, 0, 0);
+    overflow-y: auto;
+    .question-answer-ul {
+      width: 100%;
+      .question-answer-wrap {
+        border-bottom: 1px rgba(238, 238, 238, 1) solid;
+        .question-wrap {
+          margin: 10px 10px 0 10px;
+          padding: 10px;
+          box-sizing: border-box;
+          border-bottom: 1px rgba(238, 238, 238, 1) solid;
+          .question-name {
+            @include ellipsis();
+            width: 100%;
+            font-weight: 400;
+            font-size: 12px;
+            color: #666666;
+          }
+          .self {
+            color: rgba(15, 151, 229, 1);
+          }
+          .question-content {
+            @include word-break();
+            width: 100%;
+            margin-top: 15px;
+            font-size: 13px;
+            font-weight: 400;
+            color: rgba(51, 51, 51, 1);
+            line-height: 20px;
+          }
+        }
+        .anwser-wrap {
+          box-sizing: border-box;
+          margin: 13px 20px 10px 20px;
+          .anwser-arrows {
+            @include width-height(12px, 12px);
+            background-image: url(~@views/live/cc/assets/images/live-icons2.png);
+            background-repeat: no-repeat;
+            background-position: 0 -260px;
+            float: left;
+          }
+          .anwser-box {
+            padding-left: 20px;
+            .anwser-name {
+              font-size: 12px;
+              font-weight: 400;
+              color: #03990b;
+              @include ellipsis();
+            }
+            .anwser-content {
+              font-size: 13px;
+              font-weight: 400;
+              color: rgba(51, 51, 51, 1);
+              margin-top: 9px;
+              @include word-break();
+              line-height: 20px;
+            }
+          }
+        }
+      }
+    }
+  }
+}

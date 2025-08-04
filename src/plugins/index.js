@@ -1,0 +1,5 @@
+export { setupGlobalFilter } from '@/plugins/globalFilter'
+export { setupGlobalMethods } from '@/plugins/globalMethods'
+export { setupGlobalExtensions } from '@/plugins/globalExtensions'
+export { setupCustomComponents } from '@/plugins/customComponents'
+export { setupDirectives } from '@/plugins/directives'

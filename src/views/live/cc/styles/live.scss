@@ -1,0 +1,99 @@
+@import '@views/live/cc/assets/styles/header.scss';
+.live {
+  input,
+  p {
+    margin: 0;
+    padding: 0;
+  }
+  ul,
+  ol {
+    list-style-type: none;
+  }
+  position: absolute;
+  @include width-height-full();
+  overflow-x: auto;
+  .video-wrapper {
+    @include width-height(260px, 196px);
+    @include layout(0, unset, unset, 0);
+    z-index: 10;
+    &.video-big {
+      @include width-height(auto, auto);
+      @include layout(0, 270px, 80px, 270px);
+    }
+  }
+  .document-wrapper {
+    @include width-height(auto, auto);
+    @include layout(0, 270px, 80px, 270px);
+    z-index: 10;
+    &.video-small {
+      @include width-height(260px, 196px);
+      @include layout(0, unset, unset, 0);
+    }
+  }
+  .left {
+    width: 260px;
+    overflow: hidden;
+    @include layout(0, unset, 0, 0);
+    .question-wrapper {
+      @include layout(196px, 0, 0, 0);
+      min-width: 260px;
+      #questionAnswer {
+        @include width-height-full();
+      }
+    }
+  }
+  .center {
+    @include layout(0, 260px, 0, 260px);
+    z-index: 3;
+    background: #eef1f2;
+    .left-bar,
+    .right-bar {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 10px;
+      background-color: #bfcdd9;
+      cursor: pointer;
+      z-index: 9;
+    }
+    .left-bar {
+      left: 0;
+    }
+    .right-bar {
+      right: 0;
+    }
+    .bar-swith {
+      background-image: url(~@views/live/cc/assets/images/live-icons.png);
+      background-repeat: no-repeat;
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 6px;
+      height: 7px;
+      margin-left: -3px;
+      margin-top: -4px;
+      &.left-icons {
+        background-position: -25px -100px;
+      }
+      &.right-icons {
+        background-position: -35px -100px;
+      }
+    }
+    .controls-wrapper {
+      @include layout(unset, 20px, 15px, 20px);
+      height: 50px;
+      background-color: #e4e4e4;
+    }
+  }
+  .right {
+    width: 260px;
+    overflow: hidden;
+    @include layout(0, 0, 0, unset);
+    .chat-wrapper {
+      @include layout(0, 0, 0, 0);
+      #chat {
+        @include width-height-full();
+      }
+    }
+  }
+}
